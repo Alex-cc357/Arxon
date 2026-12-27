@@ -1,43 +1,53 @@
-![‘Arxon Player’](assets/arxon.png)
+![Arxon Player](assets/arxon.png)
 
-<p align="center"><a href="README.md">Español</a> · <strong>English</strong></p>
+<p align="center"><a href="README.md">Español</a> · <strong>English</strong> &nbsp; / &nbsp; <a href="#editions">Editions</a> &nbsp; / &nbsp; <a href="https://github.com/Alex-cc357/Arxon/issues/new/choose">Give feedback</a></p>
 
 # Arxon Player · Find the exact frame
 
-Play local videos without an account or ads. Hover over the timeline to preview a scene, pause and step through it one frame at a time.
+Play local videos without an account or ads. Floating controls appear when you need them and fade away when you’re watching.
 
-**Preview · 0.5.1** · Windows x64 · Experimental Linux build · Downloads pending
+**Version 0.5.1 preview** · Windows 10 / 11 x64 · Linux experimental  
+The first public download is in preparation.
 
-![Arxon Player with floating controls and the playback menu](assets/player.png)
+[![Arxon on Windows with amber floating controls over a scene from Ready Player One](assets/reproduccion.jpg)](assets/reproduccion.jpg)
 
-## From a scene to a still
+## From a scene to a PNG
 
-| Preview the timeline | Loop a sequence |
-| :---: | :---: |
-| [![Thumbnail above the timeline](assets/5-capitulos.png)](assets/5-capitulos.png) | [![Arxon playback controls](assets/6-bucle-ab.png)](assets/6-bucle-ab.png) |
-| Move along the timeline to find a shot. | Press **A** at the start and **B** at the end. |
+Hover over the timeline to preview a shot. Pause with <kbd>Space</kbd>, then press <kbd>S</kbd> to step back one frame or <kbd>F</kbd> to step forward. Save a PNG at the video’s original resolution with <kbd>Ctrl</kbd> + <kbd>S</kbd>.
 
-*These two examples show the 0.4.0 interface.*
+[![Timeline thumbnail and playback speed menu with subtitles on](assets/escenas.jpg)](assets/escenas.jpg)
 
-Pause with **Space**. Use **S** to go back one frame and **F** to step forward. Press **Ctrl + S** to save a full-resolution PNG.
+To repeat a line of dialogue or study a movement, mark the start with <kbd>A</kbd> and the end with <kbd>B</kbd>. You can also adjust playback speed, switch audio tracks and sync SRT, ASS or VTT subtitles.
 
-## Make it yours
+## From full screen to mini player
 
-- Open a folder, build a playlist and resume where you left off.
-- Switch audio tracks, adjust timing and load SRT, ASS or VTT subtitles.
-- Customize colors, type, panel opacity and shortcuts. Switch to the mini player while you work.
+Double-click to fill the screen. When you need to get back to work, press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd> to keep a small video window above your other apps.
 
-## Editions in testing
+[![Light controls in full screen and the pinned mini player](assets/mini.jpg)](assets/mini.jpg)
 
-| Edition | Where your settings live |
-| --- | --- |
-| Windows 10 / 11 · Installer | Your Windows profile |
-| Windows 10 / 11 · Portable | The `Data` folder next to the app |
-| Linux · Flatpak | The app’s private Flatpak directory |
+## Your colors and controls
 
-The next step is to verify installation and updates on Windows and test playback on a Linux desktop.
+[![Welcome screen with red, lime and violet accents](assets/bienvenida.png)](assets/bienvenida.png)
 
-[Share an idea or report a problem](https://github.com/Alex-cc357/Arxon/issues/new/choose) · Issues are public. Leave out personal files, passwords and recovery codes.
+Open **Settings** with <kbd>Ctrl</kbd> + <kbd>,</kbd>. Under **Appearance**, choose from ten themes or create one with your own colors, typeface and opacity. Under **Controls**, choose which tools to show and arrange them in the order you prefer.
+
+[![Theme picker and quick tool settings](assets/preferencias.png)](assets/preferencias.png)
+
+The glass effect adapts to playback performance. In version 0.5.1 it can switch off during playback. Some fonts need to be installed locally.
+
+## Editions
+
+| Edition in testing | Best for | Settings location |
+| --- | --- | --- |
+| **Windows · Installer** | Everyday use with Start menu and Open with integration | Your Windows profile |
+| **Windows · Portable** | A USB drive or a separate profile | The `Data` folder next to the app |
+| **Linux · Flatpak** | Experimental on x86_64, pending tests on physical Linux hardware | The app’s private Flatpak directory |
+
+[![Completed installation and update screen for Arxon Player on Windows](assets/instalador.png)](assets/instalador.png)
+
+**What would you change in Arxon?** [Suggest a feature or report a problem](https://github.com/Alex-cc357/Arxon/issues/new/choose). Reports are public. Leave out file paths, usernames and personal files.
+
+<sub>Screenshots of Arxon Player on Windows featuring scenes from Ready Player One and the Grand Theft Auto VI trailer. Videos are shown for demonstration and are not included with the player.</sub>
 
 ---
 

@@ -1,43 +1,53 @@
-![‘Arxon Player’](assets/arxon.png)
+![Arxon Player](assets/arxon.png)
 
-<p align="center"><strong>Español</strong> · <a href="README.en.md">English</a></p>
+<p align="center"><strong>Español</strong> · <a href="README.en.md">English</a> &nbsp; / &nbsp; <a href="#ediciones">Ediciones</a> &nbsp; / &nbsp; <a href="https://github.com/Alex-cc357/Arxon/issues/new/choose">Enviar comentarios</a></p>
 
 # Arxon Player · Encuentra el fotograma exacto
 
-Reproduce videos locales sin cuentas ni anuncios. Pasa el cursor por la línea de tiempo para localizar una escena, pausa y recórrela cuadro por cuadro.
+Reproduce tus videos locales sin cuentas ni anuncios. Los controles flotantes aparecen cuando los necesitas y se ocultan para dejarte ver la película.
 
-**Vista previa · 0.5.1** · Windows x64 · Linux experimental · Descargas pendientes
+**Vista previa de la versión 0.5.1** · Windows 10 / 11 x64 · Linux experimental  
+La primera descarga pública sigue en preparación.
 
-![Arxon Player con controles flotantes y menú de reproducción](assets/reproductor.png)
+[![Arxon en Windows con controles flotantes en ámbar sobre una escena de Ready Player One](assets/reproduccion.jpg)](assets/reproduccion.jpg)
 
-## De la escena a la captura
+## De una escena a un PNG
 
-| Vista previa | Bucle A–B |
-| :---: | :---: |
-| [![Miniatura sobre la línea de tiempo](assets/5-capitulos.png)](assets/5-capitulos.png) | [![Controles de reproducción de Arxon](assets/6-bucle-ab.png)](assets/6-bucle-ab.png) |
-| Recorre la barra hasta encontrar la toma. | Marca el inicio con **A** y el final con **B** para repetir el tramo. |
+Pasa el cursor por la línea de tiempo para ver una miniatura. Cuando encuentres la toma, pausa con <kbd>Espacio</kbd> y usa <kbd>S</kbd> para retroceder un cuadro o <kbd>F</kbd> para avanzar. Guarda el fotograma a la resolución original del video con <kbd>Ctrl</kbd> + <kbd>S</kbd>.
 
-*Estos dos ejemplos muestran la interfaz de la versión 0.4.0.*
+[![Miniatura al recorrer la línea de tiempo y selector de velocidad con subtítulos activos](assets/escenas.jpg)](assets/escenas.jpg)
 
-Pausa con **Espacio**. Usa **S** para retroceder un fotograma y **F** para avanzar. Con **Ctrl + S** guardas un PNG a la resolución original del video.
+Para repetir un diálogo o estudiar un movimiento, marca el inicio con <kbd>A</kbd> y el final con <kbd>B</kbd>. También puedes ajustar la velocidad, cambiar la pista de audio y sincronizar subtítulos SRT, ASS o VTT.
 
-## A tu manera
+## De pantalla completa al minirreproductor
 
-- Abre una carpeta, arma una lista y retoma la reproducción donde la dejaste.
-- Cambia la pista de audio, ajusta la sincronización y carga subtítulos SRT, ASS o VTT.
-- Personaliza colores, tipografía, opacidad y atajos. Activa el minirreproductor mientras trabajas.
+Haz doble clic para llenar la pantalla. Si necesitas seguir trabajando, pulsa <kbd>Ctrl</kbd> + <kbd>Mayús</kbd> + <kbd>M</kbd> y deja el video en una ventana pequeña sobre las demás.
 
-## Ediciones en pruebas
+[![Controles claros en pantalla completa y minirreproductor anclado](assets/mini.jpg)](assets/mini.jpg)
 
-| Edición | Dónde se guardan tus ajustes |
-| --- | --- |
-| Windows 10 / 11 · Instalable | En tu perfil de Windows |
-| Windows 10 / 11 · Portable | En la carpeta `Data`, junto al programa |
-| Linux · Flatpak | En el directorio privado de la app en Flatpak |
+## Tu pantalla, tus controles
 
-El siguiente paso es comprobar la instalación y las actualizaciones en Windows y probar la reproducción en un escritorio Linux.
+[![La pantalla de bienvenida con acentos rojos, verde lima y violeta](assets/bienvenida.png)](assets/bienvenida.png)
 
-[Comparte una idea o reporta un problema](https://github.com/Alex-cc357/Arxon/issues/new/choose) · Los reportes son públicos. Omite archivos personales, contraseñas y códigos de recuperación.
+Abre **Configuración** con <kbd>Ctrl</kbd> + <kbd>,</kbd>. En **Apariencia** puedes elegir entre diez temas o crear uno con tus colores, tipografía y opacidad. En **Controles** eliges qué herramientas tener a la mano y en qué orden.
+
+[![Selector de temas y configuración de herramientas rápidas](assets/preferencias.png)](assets/preferencias.png)
+
+El efecto de cristal se adapta al rendimiento del equipo. En la versión 0.5.1 puede desactivarse durante la reproducción. Algunas tipografías requieren instalación local.
+
+## Ediciones
+
+| Edición en pruebas | Cuándo elegirla | Dónde guarda tus ajustes |
+| --- | --- | --- |
+| **Windows · Instalable** | Para tu PC de uso diario, con acceso desde Inicio y «Abrir con» | En tu perfil de Windows |
+| **Windows · Portable** | Para llevar Arxon en una USB o tener un perfil independiente | En la carpeta `Data` junto al programa |
+| **Linux · Flatpak** | Experimental en x86_64, pendiente de validación en hardware real | En el directorio privado de Flatpak |
+
+[![Instalación completa y actualización de Arxon Player para Windows](assets/instalador.png)](assets/instalador.png)
+
+**¿Qué mejorarías en Arxon?** [Propón una función o reporta un problema](https://github.com/Alex-cc357/Arxon/issues/new/choose). Los reportes son públicos. Omite rutas, nombres de usuario y archivos personales.
+
+<sub>Capturas de Arxon Player en Windows con escenas de Ready Player One y del tráiler de Grand Theft Auto VI. Los videos se muestran como ejemplo y no se incluyen con el reproductor.</sub>
 
 ---
 
