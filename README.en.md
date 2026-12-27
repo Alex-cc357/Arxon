@@ -48,6 +48,18 @@ The glass effect adapts to playback performance. In version 0.5.1 it can switch 
 **What would you change in Arxon?** [Suggest a feature or report a problem](https://github.com/Alex-cc357/Arxon/issues/new/choose). Reports are public. Leave out file paths, usernames and personal files.
 
 <sub>Screenshots of Arxon Player on Windows featuring scenes from Ready Player One and the Grand Theft Auto VI trailer. Videos are shown for demonstration and are not included with the player.</sub>
+## 💚 Support independent software
+
+Arxon grew out of my love of technology, design and the freedom to use software offline. I build apps you can customize, with respect for your privacy.
+
+**Arxon is completely free.** Contributions are voluntary. Every feature is available to everyone, whether or not you contribute.
+
+If you enjoy using Arxon, your support gives me more time to improve performance, fix bugs and build new tools. Sharing feedback helps too.
+
+Thank you for being part of this project.
+
+*Alex Casarrubias Centeno · Alex Rye*
+
 
 ---
 

@@ -48,6 +48,18 @@ El efecto de cristal se adapta al rendimiento del equipo. En la versión 0.5.1 p
 **¿Qué mejorarías en Arxon?** [Propón una función o reporta un problema](https://github.com/Alex-cc357/Arxon/issues/new/choose). Los reportes son públicos. Omite rutas, nombres de usuario y archivos personales.
 
 <sub>Capturas de Arxon Player en Windows con escenas de Ready Player One y del tráiler de Grand Theft Auto VI. Los videos se muestran como ejemplo y no se incluyen con el reproductor.</sub>
+## 💚 Apoya el desarrollo independiente
+
+Arxon nace de mi pasión por la tecnología, el diseño y la libertad de usar software sin depender de servicios externos. Creo aplicaciones que puedes personalizar, que funcionan sin conexión y que respetan tu privacidad.
+
+**Arxon es completamente gratis.** Las aportaciones son voluntarias. Todas las funciones están disponibles para todos, aporten o no.
+
+Si disfrutas usando Arxon, tu apoyo me permite dedicar más tiempo a mejorar su rendimiento, corregir errores y crear nuevas herramientas. Compartir tu experiencia también ayuda.
+
+Gracias por formar parte de este proyecto.
+
+*Alex Casarrubias Centeno · Alex Rye*
+
 
 ---
 
