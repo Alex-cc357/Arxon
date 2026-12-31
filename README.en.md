@@ -8,8 +8,13 @@
 
 Play local videos without an account or ads. Floating controls appear when you need them and fade away when you’re watching.
 
-**Version 0.5.1 preview** · Windows 10 / 11 x64 · Linux experimental  
-The first public download is in preparation.
+**Arxon Player 0.5.4** · Windows 10 / 11 x64
+
+[**Download installer (.exe)**](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/Arxon-Setup-0.5.4-x64.exe) · [**Download portable (.zip)**](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/Arxon-Portable-0.5.4-x64.zip)
+
+Extract the entire ZIP before launching the portable app.
+
+[Latest release](https://github.com/Alex-cc357/Arxon/releases/latest) · [SHA-256](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/SHA256SUMS.txt)
 
 [![Arxon on Windows with amber floating controls over a scene from Ready Player One](assets/reproduccion.jpg)](assets/reproduccion.jpg)
 
@@ -35,15 +40,14 @@ Open **Settings** with <kbd>Ctrl</kbd> + <kbd>,</kbd>. Under **Appearance**, cho
 
 [![Theme picker and quick tool settings](assets/preferencias.png)](assets/preferencias.png)
 
-The glass effect adapts to playback performance. In version 0.5.1 it can switch off during playback. Some fonts need to be installed locally.
+The glass effect adapts to playback performance. Some fonts need to be installed locally.
 
 ## Editions
 
-| Edition in testing | Best for | Settings location |
+| Edition | Best for | Settings location |
 | --- | --- | --- |
 | **Windows · Installer** | Everyday use with Start menu and Open with integration | Your Windows profile |
 | **Windows · Portable** | A USB drive or a separate profile | The `Data` folder next to the app |
-| **Linux · Flatpak** | Experimental on x86_64, pending tests on physical Linux hardware | The app’s private Flatpak directory |
 
 [![Completed installation and update screen for Arxon Player on Windows](assets/instalador.png)](assets/instalador.png)
 
