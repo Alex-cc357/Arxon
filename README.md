@@ -2,6 +2,8 @@
 
 <p align="center"><strong>Español</strong> · <a href="README.en.md">English</a> &nbsp; / &nbsp; <a href="#ediciones">Ediciones</a> &nbsp; / &nbsp; <a href="https://github.com/Alex-cc357/Arxon/issues/new/choose">Enviar comentarios</a></p>
 
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Invítame un café · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Inv%C3%ADtame_un_caf%C3%A9-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
+
 # Arxon Player · Encuentra el fotograma exacto
 
 Reproduce tus videos locales sin cuentas ni anuncios. Los controles flotantes aparecen cuando los necesitas y se ocultan para dejarte ver la película.
@@ -49,6 +51,8 @@ El efecto de cristal se adapta al rendimiento del equipo. En la versión 0.5.1 p
 
 <sub>Capturas de Arxon Player en Windows con escenas de Ready Player One y del tráiler de Grand Theft Auto VI. Los videos se muestran como ejemplo y no se incluyen con el reproductor.</sub>
 ## 💚 Apoya el desarrollo independiente
+
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Invítame un café · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Inv%C3%ADtame_un_caf%C3%A9-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
 
 Arxon nace de mi pasión por la tecnología, el diseño y la libertad de usar software sin depender de servicios externos. Creo aplicaciones que puedes personalizar, que funcionan sin conexión y que respetan tu privacidad.
 

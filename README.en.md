@@ -2,6 +2,8 @@
 
 <p align="center"><a href="README.md">Español</a> · <strong>English</strong> &nbsp; / &nbsp; <a href="#editions">Editions</a> &nbsp; / &nbsp; <a href="https://github.com/Alex-cc357/Arxon/issues/new/choose">Give feedback</a></p>
 
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Buy me a coffee · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
+
 # Arxon Player · Find the exact frame
 
 Play local videos without an account or ads. Floating controls appear when you need them and fade away when you’re watching.
@@ -49,6 +51,8 @@ The glass effect adapts to playback performance. In version 0.5.1 it can switch 
 
 <sub>Screenshots of Arxon Player on Windows featuring scenes from Ready Player One and the Grand Theft Auto VI trailer. Videos are shown for demonstration and are not included with the player.</sub>
 ## 💚 Support independent software
+
+<p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Buy me a coffee · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
 
 Arxon grew out of my love of technology, design and the freedom to use software offline. I build apps you can customize, with respect for your privacy.
 
