@@ -8,8 +8,13 @@
 
 Reproduce tus videos locales sin cuentas ni anuncios. Los controles flotantes aparecen cuando los necesitas y se ocultan para dejarte ver la película.
 
-**Vista previa de la versión 0.5.1** · Windows 10 / 11 x64 · Linux experimental  
-La primera descarga pública sigue en preparación.
+**Arxon Player 0.5.4** · Windows 10 / 11 x64
+
+[**Descargar instalador (.exe)**](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/Arxon-Setup-0.5.4-x64.exe) · [**Descargar portable (.zip)**](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/Arxon-Portable-0.5.4-x64.zip)
+
+Extrae el ZIP completo antes de abrir la edición portable.
+
+[Última versión](https://github.com/Alex-cc357/Arxon/releases/latest) · [SHA-256](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/SHA256SUMS.txt)
 
 [![Arxon en Windows con controles flotantes en ámbar sobre una escena de Ready Player One](assets/reproduccion.jpg)](assets/reproduccion.jpg)
 
@@ -35,15 +40,14 @@ Abre **Configuración** con <kbd>Ctrl</kbd> + <kbd>,</kbd>. En **Apariencia** pu
 
 [![Selector de temas y configuración de herramientas rápidas](assets/preferencias.png)](assets/preferencias.png)
 
-El efecto de cristal se adapta al rendimiento del equipo. En la versión 0.5.1 puede desactivarse durante la reproducción. Algunas tipografías requieren instalación local.
+El efecto de cristal se adapta al rendimiento del equipo. Algunas tipografías requieren instalación local.
 
 ## Ediciones
 
-| Edición en pruebas | Cuándo elegirla | Dónde guarda tus ajustes |
+| Edición | Cuándo elegirla | Dónde guarda tus ajustes |
 | --- | --- | --- |
 | **Windows · Instalable** | Para tu PC de uso diario, con acceso desde Inicio y «Abrir con» | En tu perfil de Windows |
 | **Windows · Portable** | Para llevar Arxon en una USB o tener un perfil independiente | En la carpeta `Data` junto al programa |
-| **Linux · Flatpak** | Experimental en x86_64, pendiente de validación en hardware real | En el directorio privado de Flatpak |
 
 [![Instalación completa y actualización de Arxon Player para Windows](assets/instalador.png)](assets/instalador.png)
 
