@@ -2,19 +2,16 @@
 
 <p align="center"><a href="README.md">Español</a> · <strong>English</strong> &nbsp; / &nbsp; <a href="#editions">Editions</a> &nbsp; / &nbsp; <a href="https://github.com/Alex-cc357/Arxon/issues/new/choose">Give feedback</a></p>
 
+> [!WARNING]
+> **Downloads temporarily paused · Arxon Player 0.5.4**
+>
+> We’ve paused downloads of both the installer and the portable edition while we investigate a Microsoft Defender alert about the Windows installer. If you already downloaded the installer, please don’t run it or restore it from quarantine. We’ll update this notice when we have more information.
+
 <p align="center"><a href="https://ko-fi.com/alexrye"><img height="40" alt="Buy me a coffee · Ko-fi" src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-B3F653?style=for-the-badge&amp;logo=kofi&amp;logoColor=FF5E5B&amp;labelColor=161D29"></a></p>
 
 # Arxon Player · Find the exact frame
 
 Play local videos without an account or ads. Floating controls appear when you need them and fade away when you’re watching.
-
-**Arxon Player 0.5.4** · Windows 10 / 11 x64
-
-[**Download installer (.exe)**](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/Arxon-Setup-0.5.4-x64.exe) · [**Download portable (.zip)**](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/Arxon-Portable-0.5.4-x64.zip)
-
-Extract the entire ZIP before launching the portable app.
-
-[Latest release](https://github.com/Alex-cc357/Arxon/releases/latest) · [SHA-256](https://github.com/Alex-cc357/Arxon/releases/download/v0.5.4/SHA256SUMS.txt)
 
 [![Arxon on Windows with amber floating controls over a scene from Ready Player One](assets/reproduccion.jpg)](assets/reproduccion.jpg)
 
